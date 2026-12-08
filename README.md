@@ -1,23 +1,33 @@
 # Video Player
 
-A clean, Movies & TV–style video player for Windows 10/11, powered by **mpv**. It plays
-virtually any format and stays smooth during screen sharing (e.g. Discord streams).
+A clean video player for Windows 10/11, powered by **mpv**, with an interface modeled on the
+Movies & TV app. It plays virtually any format and stays smooth during screen sharing
+(e.g. Discord streams).
 
 The interface is shown in Turkish on Turkish Windows and in English everywhere else.
 
+![Video Player — paused, with controls shown](docs/screenshot.jpg)
+
+## Download
+
+Get the latest version from [Releases](../../releases/latest):
+
+- `VideoPlayer-…-win-x64.msi` — installer; installs for the current user, no admin rights needed
+- `VideoPlayer-…-win-x64.zip` — portable, extract and run
+
 ## Features
 
-- Borderless Movies & TV–style interface; controls and window buttons fade out when the
+- Borderless interface; controls and window buttons fade out when the
   mouse stops moving
-- Movies & TV–style reveal lighting: the square control buttons' borders light up around the
+- Reveal lighting: the square control buttons' borders light up around the
   cursor as it approaches
 - Other videos in the opened file's folder are queued in File Explorer order
-- Movies & TV–style previous/next arrows on the left and right edges of the video (hidden when there is no video in that direction)
+- Previous/next arrows on the left and right edges of the video (hidden when there is no video in that direction)
 - **Drag to switch:** grab the video and drag it sideways — it slides inside the window,
   and if you drag far enough it slides out and the next/previous video in the folder starts
-- Movies & TV–style layout measured pixel by pixel: the video title appears in large type for
+- Layout matched pixel by pixel: the video title appears in large type for
   ~2.7 s when paused and the mouse moves (never while playing), with a deeper shade behind it
-- Movies & TV–style seek bar: thin track in the light accent color, ring thumb that fills while
+- Seek bar: thin track in the light accent color, ring thumb that fills while
   pressed, elapsed and remaining time (hh:mm:ss) below the bar; click the right one for total time
 - **Precise seeking:** press anywhere on the seek bar and drag; the video pauses while the
   button is held and shows the exact frame under the cursor. Move the cursor up away from the
@@ -29,7 +39,7 @@ The interface is shown in Turkish on Turkish Windows and in English everywhere e
   23.976 fps films are retimed to 24 fps to fit 144 Hz exactly
 - Optional frame interpolation ("⋯" menu → Video) for judder-free motion when the video frame
   rate doesn't divide the refresh rate (e.g. 60 or 30 fps on 144 Hz)
-- **Subtitles and audio tracks:** Movies & TV–style menu next to the volume button to choose
+- **Subtitles and audio tracks:** menu next to the volume button to choose
   embedded or external subtitles and audio tracks, or load a subtitle file (or just drop one on
   the window). Subtitle files are found automatically even with a language suffix
   (`Movie.tr.srt`, `Movie.English.srt`) or in a `Subs` folder; subtitles in the Windows display
